@@ -1,6 +1,6 @@
 # Custom Recipe
 
-## concrete!
+## Concrete!
 
 **Now you can start by cooking the gravel in your furnace!**
 <img width="1036" height="978" alt="Screenshot 2025-10-20 at 10 03 14" src="https://github.com/user-attachments/assets/013eaa81-c510-423c-8c0a-b93aa55eaae9" />
