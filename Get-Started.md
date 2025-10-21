@@ -14,7 +14,8 @@ Copy then paste this on your Server Address. (Multiplayer -> Add Server / Direct
 ap1.nxb.nexuscloud.asia:25075
 ```
 
-## Bedrock Adress & Version - Mobile, PC, PS, XBOX etc.**
+## Bedrock Adress & Version
+_Mobile, PC, PS, XBOX etc._
 
 *Recommended: 1.21.1+, Minimum: 1.14+, Server Version: 1.21.10*  
 Copy then paste this on your Server Address. (Multiplayer -> Add Server / Direct)
